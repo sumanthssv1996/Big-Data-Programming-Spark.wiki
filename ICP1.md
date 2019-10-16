@@ -38,3 +38,16 @@
 ### We have used both transformations and actions of the spark.
 ## Execution:
 ![](https://github.com/sumanthssv1996/Big-Data-Programming-Spark/blob/master/ICP1/DOC/14.JPG)
+
+## 2. Secondary Sorting:
+## Input:
+![](https://github.com/sumanthssv1996/Big-Data-Programming-Spark/blob/master/ICP1/DOC/21.JPG)
+### We are giving some ordered pairs with keys to sort.
+## Output:
+![](https://github.com/sumanthssv1996/Big-Data-Programming-Spark/blob/master/ICP1/DOC/24.JPG)
+![](https://github.com/sumanthssv1996/Big-Data-Programming-Spark/blob/master/ICP1/DOC/25.JPG)
+### We are getting the sorted list as output.
+## Code:
+![](https://github.com/sumanthssv1996/Big-Data-Programming-Spark/blob/master/ICP1/DOC/22.JPG)
+## Execution:
+![](https://github.com/sumanthssv1996/Big-Data-Programming-Spark/blob/master/ICP1/DOC/23.JPG)
