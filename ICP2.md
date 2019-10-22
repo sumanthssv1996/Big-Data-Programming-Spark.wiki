@@ -16,3 +16,18 @@
 ![](https://github.com/sumanthssv1996/Big-Data-Programming-Spark/blob/master/ICP2/Doc/13.JPG)
 ### * After we perform the merge sort on the given array of input we are going to get the sorted array as the output.
 ![](https://github.com/sumanthssv1996/Big-Data-Programming-Spark/blob/master/ICP2/Doc/15.JPG)
+
+## 2. Depth First Search:
+### * It is similar to Depth First Traversal. But instead of a tree we are going to perform it in graphs.
+### * In order to avoid loops, We are marking the nodes after they have been visited for the first time.
+### * By this we can stay away from travelling to node that has already been visited.
+### * When we have reached a dead end it travels back to the previous node to check if any other nodes have been left unvisited.
+### * After all the nodes are traveled we are getting the output in the order of nodes we have visited one by one.
+### * We are going to give inputs of the graph in the form of lists. Each list consists the neighboring nodes.
+![](https://github.com/sumanthssv1996/Big-Data-Programming-Spark/blob/master/ICP2/Doc/21.JPG)
+### * When we enter a node we check if it is visited.If it is not visited we are going to mark it visited and check it's neighboring nodes.If we find a dead end we do back tracking.
+![](https://github.com/sumanthssv1996/Big-Data-Programming-Spark/blob/master/ICP2/Doc/22.JPG)
+### * Now we are telling to start from node 4.
+![](https://github.com/sumanthssv1996/Big-Data-Programming-Spark/blob/master/ICP2/Doc/23.JPG)
+### * This the order of the nodes we have visited.
+![](https://github.com/sumanthssv1996/Big-Data-Programming-Spark/blob/master/ICP2/Doc/24.JPG)
