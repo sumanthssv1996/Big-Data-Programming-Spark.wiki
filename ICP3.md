@@ -55,7 +55,7 @@
 ### * We are doing a Join operation.
 ![](https://github.com/sumanthssv1996/Big-Data-Programming-Spark/blob/master/ICP3/Doc/25.JPG)
 
-###* We are creating two data sets namely df3 and df4 and naming them left and right, the join operation is performed on the timestamp field from left and right data-sets.
+### * We are creating two data sets namely df3 and df4 and naming them left and right, the join operation is performed on the timestamp field from left and right data-sets.
 ![](https://github.com/sumanthssv1996/Big-Data-Programming-Spark/blob/master/ICP3/Doc/26.JPG)
 
 ### * The following command is for getting the 13th row in data set
