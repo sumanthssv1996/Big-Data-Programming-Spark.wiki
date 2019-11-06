@@ -22,4 +22,23 @@
 ![](https://github.com/sumanthssv1996/Big-Data-Programming-Spark/blob/master/ICP4/Doc/6.JPG)
 
 ## Part-2:
-### * We are performing word count from the 
+### * We are performing word count from the sever port. We are connecting to the server port and we start listening the data. As soon as we receive the data then word count is performed on it.
+![](https://github.com/sumanthssv1996/Big-Data-Programming-Spark/blob/master/ICP4/Doc/7.JPG)
+### * We are sepecifying the time interval as 5 seconds.
+### * After the data is received from the port, the data is mapped.
+![](https://github.com/sumanthssv1996/Big-Data-Programming-Spark/blob/master/ICP4/Doc/8.JPG)
+### * We are using netcat to connect to the port.
+### * And we are sending data through the port.
+![](https://github.com/sumanthssv1996/Big-Data-Programming-Spark/blob/master/ICP4/Doc/9.JPG)
+### * The data received is taken and mapped and we get the output.
+
+## Bonus:
+### * In the bonus we are writing a program to count the character frequency in a word. The words with the same character count are given as a output.
+### * This code is written in python.
+![](https://github.com/sumanthssv1996/Big-Data-Programming-Spark/blob/master/ICP4/Doc/10.JPG)
+### * We are specifying to listen to the port for every 5 seconds to check for new data.
+### * After receiving new data, the data is mapped.
+![](https://github.com/sumanthssv1996/Big-Data-Programming-Spark/blob/master/ICP4/Doc/11.JPG)
+### * Data is sent through the port by using netcat in Command Prompt.
+![](https://github.com/sumanthssv1996/Big-Data-Programming-Spark/blob/master/ICP4/Doc/12.JPG)
+### * We get the final output.
