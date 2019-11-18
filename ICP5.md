@@ -54,4 +54,10 @@
 ### We can solve this by grouping them by count.
 ![](https://github.com/sumanthssv1996/Big-Data-Programming-Spark/blob/master/ICP5/Doc/b2.JPG)
 ![](https://github.com/sumanthssv1996/Big-Data-Programming-Spark/blob/master/ICP5/Doc/b3.JPG)
-### * Highest ratio between In degree and few
+### * Highest ratio between In degree and fewest out degrees
+![](https://github.com/sumanthssv1996/Big-Data-Programming-Spark/blob/master/ICP5/Doc/b4.JPG)
+![](https://github.com/sumanthssv1996/Big-Data-Programming-Spark/blob/master/ICP5/Doc/b5.JPG)
+### * Saving the graphs to a new generated file
+![](https://github.com/sumanthssv1996/Big-Data-Programming-Spark/blob/master/ICP5/Doc/b6.JPG)
+![](https://github.com/sumanthssv1996/Big-Data-Programming-Spark/blob/master/ICP5/Doc/b7.JPG)
+![](https://github.com/sumanthssv1996/Big-Data-Programming-Spark/blob/master/ICP5/Doc/b8.JPG)
