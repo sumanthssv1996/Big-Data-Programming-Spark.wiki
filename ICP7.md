@@ -44,15 +44,29 @@ output
 
 ![](https://github.com/sumanthssv1996/Big-Data-Programming-Spark/blob/master/ICP7/Documentation/7.JPG)
 
+Decision tree
+
 ![](https://github.com/sumanthssv1996/Big-Data-Programming-Spark/blob/master/ICP7/Documentation/8.JPG)
+
+output
 
 ![](https://github.com/sumanthssv1996/Big-Data-Programming-Spark/blob/master/ICP7/Documentation/9.JPG)
 
+linear regression
+
 ![](https://github.com/sumanthssv1996/Big-Data-Programming-Spark/blob/master/ICP7/Documentation/10.JPG)
+
+output
 
 ![](https://github.com/sumanthssv1996/Big-Data-Programming-Spark/blob/master/ICP7/Documentation/11.JPG)
 
+logistic regression
+
 ![](https://github.com/sumanthssv1996/Big-Data-Programming-Spark/blob/master/ICP7/Documentation/12.JPG)
+
+output
+
+![](https://github.com/sumanthssv1996/Big-Data-Programming-Spark/blob/master/ICP7/Documentation/13.JPG)
 
 
 
